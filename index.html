@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今日奖励盲盒</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="main-card">
+            <h1>今日奖励盲盒 🎁</h1>
+            <p class="subtitle">为你今天加点小期待！</p >
+            
+            <div id="result-display" class="result-placeholder">
+                点击下方按钮开启
+            </div>
+            <button id="draw-btn">✨ 开启盲盒 ✨</button>
+        </div>
+
+        <div class="controls-card">
+            <h2>我的奖励池 (<span id="card-count">0</span>)</h2>
+            <div class="input-area">
+                <input type="text" id="need-input" placeholder="添加一个新的小确幸...">
+                <button id="add-btn">+</button>
+            </div>
+            <ul id="rewards-list">
+                </ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

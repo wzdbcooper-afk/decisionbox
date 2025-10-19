@@ -1,0 +1,193 @@
+/* --- 全新治愈系样式 --- */
+
+/* 引入外部字体并设置全局样式 */
+body {
+    font-family: 'Noto Sans SC', sans-serif;
+    background: linear-gradient(135deg, #f3e7e9 0%, #e3eeff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* 主容器 */
+.container {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* 卡片通用样式 */
+.main-card, .controls-card {
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px 0 rgba(100, 108, 144, 0.15);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.main-card {
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #3f4d67;
+    margin-top: 0;
+    font-weight: 500;
+}
+
+.subtitle {
+    color: #7d89a0;
+    margin-top: -10px;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+h2 {
+    color: #3f4d67;
+    margin-top: 0;
+    font-weight: 500;
+    text-align: left;
+    border-bottom: 1px solid #e0e5ec;
+    padding-bottom: 10px;
+}
+
+/* 结果显示区域 */
+#result-display {
+    min-height: 100px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    font-weight: 500;
+    color: #6a63b6;
+    transition: all 0.3s ease;
+    word-break: break-all;
+}
+
+#result-display.animating {
+    color: #b0b8c9;
+    font-size: 22px;
+}
+
+.result-placeholder {
+    color: #a0a9ba;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* 按钮样式 */
+button {
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#draw-btn {
+    background: linear-gradient(45deg, #89cff0, #b19cd9);
+    color: white;
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(177, 156, 217, 0.4);
+}
+
+#draw-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(177, 156, 217, 0.5);
+}
+
+#draw-btn:disabled {
+    background: #c8d3e5;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+/* 输入区域 */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#need-input {
+    flex-grow: 1;
+    padding: 12px 18px;
+    border: 1px solid #dce1e8;
+    border-radius: 12px;
+    font-size: 16px;
+    background-color: #f9faff;
+    color: #3f4d67;
+}
+
+#need-input::placeholder {
+    color: #b0b8c9;
+}
+
+#need-input:focus {
+    outline: none;
+    border-color: #a3b8d9;
+    background-color: #fff;
+}
+
+#add-btn {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: #89cff0;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#add-btn:hover {
+    background-color: #7abde0;
+}
+
+
+/* 奖励列表 */
+#rewards-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#rewards-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    background-color: #f9faff;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    color: #5b6a82;
+    font-size: 16px;
+}
+
+.delete-btn {
+    background-color: #f1aeb5;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    font-size: 14px;
+    line-height: 24px; /* 垂直居中叉号 */
+    text-align: center;
+}
+.delete-btn:hover {
+    background-color: #e88c96;
+}
